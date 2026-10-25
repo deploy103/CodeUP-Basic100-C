@@ -1,0 +1,3 @@
+# Machine-specific debugger paths
+/.vscode/launch.json
+/C Problem/.vscode/launch.json
